@@ -1,0 +1,40 @@
+name: Fetch RatuCBT APK for analysis
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout working branch
+        uses: actions/checkout@v4
+        with:
+          ref: arena/bcfc2c47-examcbt
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Download release asset (CI can reach release-assets host)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release download v1.0.0 \
+            --repo nodatanotdev/Examcbt \
+            --pattern "RatuCBT.Examb.apk" \
+            --dir .
+          ls -la RatuCBT.Examb.apk
+          file RatuCBT.Examb.apk
+
+      - name: Commit APK to working branch
+        run: |
+          git config user.name "arena-agent"
+          git config user.email "agent@arena.local"
+          git add RatuCBT.Examb.apk
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore: add RatuCBT.Examb.apk for static analysis"
+            git push origin arena/bcfc2c47-examcbt
+          fi
