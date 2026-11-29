@@ -1,0 +1,91 @@
+=== IDENTITAS ===
+package        : examratu.app.com
+versionName    : 2.4.1
+versionCode    : 4
+minSdk         : 32
+targetSdk      : 36
+maxSdk         : None
+main activity  : io.kodular.ekkywinata48.ExamRatu.Screen1
+
+=== PERMISSIONS ===
+ - android.permission.ACCESS_NETWORK_STATE
+ - android.permission.ACCESS_WIFI_STATE
+ - android.permission.INTERNET
+ - android.permission.READ_EXTERNAL_STORAGE
+ - android.permission.READ_PHONE_STATE
+ - android.permission.VIBRATE
+ - android.permission.WRITE_EXTERNAL_STORAGE
+ - com.android.vending.CHECK_LICENSE
+
+=== COMPONENTS ===
+-- activities (4) --
+    io.kodular.ekkywinata48.ExamRatu.WEBVIEW exported=?
+    io.kodular.ekkywinata48.ExamRatu.MENU exported=?
+    io.kodular.ekkywinata48.ExamRatu.Screen1 exported=?
+    com.pairip.licensecheck.LicenseActivity exported=?
+-- services (0) --
+-- receivers (0) --
+-- providers (1) --
+    androidx.core.content.FileProvider exported=?
+
+=== ASSETS ===
+    assets/11.jpg 
+    assets/22.jpg 
+    assets/33.jpg 
+    assets/Font_Awesome_6_Free-Solid-900.otf 
+    assets/MaterialIcons-Regular.ttf 
+    assets/Roboto-Regular.ttf 
+    assets/Roboto-Thin.ttf 
+    assets/aturan1.png 
+    assets/aturan_new.png 
+    assets/cover.png 
+    assets/exit.png 
+    assets/fa-brands-400.ttf 
+    assets/fa-regular-400.ttf 
+    assets/fa-solid-900.ttf 
+    assets/fontawesome-webfont.ttf 
+    assets/hm.png 
+    assets/logo_kecil.png 
+    assets/opening_logo.png 
+    assets/prog.png 
+    assets/ratu_cbt.png 
+    assets/side-menu.jpg 
+    assets/warning.png 
+    assets/wrong-answer-126515.mp3   <== AUDIO
+
+=== NATIVE LIBS ===
+    ['org.apache.http.legacy']
+
+=== MANIFEST XML (tag + attrs) ===
+  <manifest versionCode=4 versionName=2.4.1 installLocation=0 compileSdkVersion=34 compileSdkVersionCodename=14 requiredSplitTypes=base__density splitTypes= package=examratu.app.com platformBuildVersionCode=34 platformBuildVersionName=14/>
+  <uses-sdk minSdkVersion=32 targetSdkVersion=36/>
+  <uses-permission name=android.permission.INTERNET/>
+  <uses-permission name=android.permission.ACCESS_NETWORK_STATE/>
+  <uses-permission name=android.permission.VIBRATE/>
+  <uses-permission name=android.permission.ACCESS_WIFI_STATE/>
+  <uses-permission name=android.permission.READ_EXTERNAL_STORAGE/>
+  <uses-permission name=android.permission.WRITE_EXTERNAL_STORAGE maxSdkVersion=29/>
+  <uses-permission name=android.permission.READ_PHONE_STATE/>
+  <application theme=@7F0B009D label=RatuCBT Examb icon=@7F030000 name=com.pairip.application.Application debuggable=false supportsRtl=false usesCleartextTraffic=true resizeableActivity=false networkSecurityConfig=@7F080001 roundIcon=@7F030000 requestLegacyExternalStorage=true preserveLegacyExternalStorage=true/>
+  <uses-library name=org.apache.http.legacy required=false/>
+  <activity theme=@7F0B00A0 name=io.kodular.ekkywinata48.ExamRatu.Screen1 exported=true configChanges=0x00000DB0 windowSoftInputMode=0x00000010 resizeableActivity=false supportsPictureInPicture=false/>
+  <intent-filter/>
+  <action name=android.intent.action.MAIN/>
+  <category name=android.intent.category.LAUNCHER/>
+  <activity theme=@7F0B00A0 name=io.kodular.ekkywinata48.ExamRatu.WEBVIEW exported=true configChanges=0x00000DB0 windowSoftInputMode=0x00000010 resizeableActivity=false supportsPictureInPicture=false/>
+  <intent-filter/>
+  <action name=android.intent.action.MAIN/>
+  <activity theme=@7F0B00A0 name=io.kodular.ekkywinata48.ExamRatu.MENU exported=true configChanges=0x00000DB0 windowSoftInputMode=0x00000010 resizeableActivity=false supportsPictureInPicture=false/>
+  <intent-filter/>
+  <action name=android.intent.action.MAIN/>
+  <meta-data name=io.kodular.creator.VERSION value=2026.05.2/>
+  <meta-data name=io.kodular.creator.PROJECT value=5.71412723E17/>
+  <provider name=androidx.core.content.FileProvider exported=false authorities=examratu.app.com.provider grantUriPermissions=true/>
+  <meta-data name=android.support.FILE_PROVIDER_PATHS resource=@7F080002/>
+  <activity name=com.pairip.licensecheck.LicenseActivity exported=false/>
+  <meta-data name=com.android.vending.splits.required value=true/>
+  <meta-data name=com.android.stamp.source value=https://play.google.com/store/>
+  <meta-data name=com.android.stamp.type value=STAMP_TYPE_DISTRIBUTION_APK/>
+  <meta-data name=com.android.vending.splits resource=@7F080003/>
+  <meta-data name=com.android.vending.derived.apk.id value=4/>
+  <uses-permission name=com.android.vending.CHECK_LICENSE/>
